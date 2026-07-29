@@ -1,0 +1,4 @@
+﻿REMOVE_BG_API_KEY=your-remove-bg-api-key
+PAYPAL_CLIENT_ID=your-paypal-client-id
+PAYPAL_CLIENT_SECRET=your-paypal-client-secret
+JWT_SECRET=your-jwt-secret
